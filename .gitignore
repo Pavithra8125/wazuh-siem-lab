@@ -1,0 +1,33 @@
+# ============================================================
+# Wazuh SIEM Lab — .gitignore
+# ============================================================
+
+# Sensitive configuration files containing real IPs or credentials
+configs/*.key
+configs/*.pem
+configs/*_secret*
+
+# Any local environment or credential files
+.env
+*.env.local
+
+# Agent keys (would contain real enrollment keys)
+client.keys
+*.keys
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-*
+*.code-workspace
+
+# System artifacts
+*.log
+*.pid
